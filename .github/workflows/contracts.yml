@@ -145,7 +145,7 @@ jobs:
         id: openapi
         if: steps.areas.outputs.contracts != 'false' && steps.base.outputs.openapi-existed == 'true'
         continue-on-error: true
-        uses: oasdiff/oasdiff-action/breaking@4fc02a4f34e165ff69cb89d6f3e3794f6afeeb7a # v0.2.5
+        uses: oasdiff/oasdiff-action/breaking@e121779cea29e45c91eb4c399bc45a53efddf584 # v0.2.6
         with:
           base: ".contracts-base/api/openapi.yaml"
           revision: "api/openapi.yaml"
