@@ -35,7 +35,7 @@ dependencies:
       type: idf
     version: 6.1.1
   lvgl/lvgl:
-    component_hash: d5e723db3a3feca71e34e333a6598b7624e3822577d374e1d44f0e18374952e1
+    component_hash: 86513f796e0ea4ffdff9f59463996e174aa76ffcd45ff2456f425db0ef6c722b
     dependencies:
     - name: espressif/freetype
       registry_url: https://components.espressif.com
@@ -64,13 +64,13 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 9.6.0
+    version: 9.6.1
 direct_dependencies:
 - bblanchon/arduinojson
 - espressif/esp_lvgl_port
 - espressif/mdns
 - idf
 - lvgl/lvgl
-manifest_hash: 917d80d6520b0f26c273162977513783dbb8f8ecd3a15730d054c647e618576e
+manifest_hash: 5303937202d919313b2453d9108f87ddfb6d2cbf4b0267aba7d880d51a565b5a
 target: esp32c6
 version: 3.0.0
